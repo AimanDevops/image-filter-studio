@@ -1,4 +1,6 @@
 https://colab.research.google.com/drive/1-HTICM6C3kJKDXi-JfXIP_mg6aRsbkEB?usp=sharing
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]
+(https://colab.research.google.com/drive/1-HTICM6C3kJKDXi-JfXIP_mg6aRsbkEB)
 # 👑 Image Filter Studio
 
 > *Computer Vision — Complete Image Processing Pipeline*
